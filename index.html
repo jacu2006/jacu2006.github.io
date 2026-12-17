@@ -1,271 +1,119 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Javier Alberto Acuña Castro | Portafolio</title>
-    <!-- Favicon (Updated dynamically by JS to handle themes if needed, but we stick to light here) -->
-    <link rel="icon" id="favicon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%2300152a%22/><text x=%2250%22 y=%2250%22 font-family=%22Poppins, sans-serif%22 font-size=%2260%22 font-weight=%22bold%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22central%22>JA</text></svg>">
-    
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Javier Acuña, estudiante de Ingeniería de Sistemas y Computación en la UTP. Aplicaciones, IA aplicada y proyectos web y 3D.">
+  <meta name="theme-color" content="#111a23">
+  <title>Javier Acuña | Portafolio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23111a23'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='sans-serif' font-weight='bold' font-size='25' fill='%23dcfa98'%3EJA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
 </head>
-<body>
+<body id="home">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <div class="shell nav-shell">
+    <a class="brand" href="#home" aria-label="Javier Acu&ntilde;a, inicio"><span class="brand-mark" aria-hidden="true"><img src="img/logo_JA.jpg" width="40" height="40" alt=""></span><span>Javier Acuña</span></a>
+    <nav aria-label="Principal"><a href="#work">Proyectos</a><a href="#about">Sobre mí</a><a class="nav-contact" href="#contact">Contacto</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero shell" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <p class="eyebrow">Portafolio · Panamá</p>
+    <h1 id="hero-title">Javier<br>Acuña<span>.</span></h1>
+    <p class="hero-role">Estudiante de Ingeniería de Sistemas y Computación en la UTP.</p>
+    <p class="hero-intro">Desarrollo aplicaciones móviles, herramientas de escritorio y experiencias web. Me interesa aplicar la IA a problemas concretos y seguir explorando la web 3D.</p>
+    <div class="actions"><a class="button primary" href="#work">Ver proyectos</a><a class="button outline" href="https://github.com/jacu2006">Mi GitHub</a></div>
+  </div>
+  <figure class="portrait">
+    <img src="img/profile_pic.jpg" alt="Javier Alberto Acuña Castro" fetchpriority="high">
+    <figcaption><span>Javier Alberto Acuña Castro</span><span>UTP · Panamá</span></figcaption>
+  </figure>
+</section>
 
-    <!-- Atmospheric Backgrounds -->
-    <div class="bg-blobs">
-        <div class="blob-1"></div>
-        <div class="blob-2"></div>
+<section class="work" id="work" aria-labelledby="work-title">
+<div class="shell">
+  <header class="section-head">
+    <div><p class="eyebrow">Aplicaciones, web y 3D</p><h2 id="work-title">Proyectos destacados</h2></div>
+    <p>Una selección de lo que he construido, con enlaces al código y a las páginas disponibles.</p>
+  </header>
+  <div class="filters" aria-label="Filtrar proyectos" hidden>
+    <button type="button" data-filter="all" aria-pressed="true" aria-controls="project-grid">Todos</button>
+    <button type="button" data-filter="apps" aria-pressed="false" aria-controls="project-grid">Aplicaciones</button>
+    <button type="button" data-filter="ia" aria-pressed="false" aria-controls="project-grid">IA aplicada</button>
+    <button type="button" data-filter="web" aria-pressed="false" aria-controls="project-grid">Web y 3D</button>
+  </div>
+  <p id="filter-status" class="sr-only" role="status"></p>
+  <div class="project-grid" id="project-grid">
+    <article class="card feature" data-category="apps">
+      <div class="feature-copy">
+        <p class="eyebrow">Aplicación Android</p>
+        <h3>ZenPulse</h3>
+        <p>Un gestor de productividad que te ayuda a elegir tareas según tu nivel de energía. Reúne sesiones de enfoque, registro de ánimo y pausas guiadas.</p>
+        <ul class="tags" aria-label="Tecnologías"><li>React</li><li>Capacitor</li><li>Android</li></ul>
+        <div class="actions"><a class="button feature-button" href="https://zenpulseapp.netlify.app/">Ver la app</a><a class="inline-link" href="https://github.com/jacu2006/ZenPulse">Código de ZenPulse</a></div>
+      </div>
+      <div class="zen-visual"><img src="img/zenpulse.jpg" alt="Captura de la aplicación ZenPulse" loading="lazy" decoding="async"></div>
+    </article>
+
+    <article class="card project" data-category="apps">
+      <div class="cover cover-search" aria-hidden="true"><div class="mock-browser"><i></i><i></i><i></i><div class="mock-columns"><b></b><b></b></div></div></div>
+      <div class="card-copy"><p class="eyebrow">Aplicación de escritorio</p><h3>SearchWin</h3>
+      <p>Navegador para Windows con espacios de trabajo, vista dividida y modo lectura.</p>
+      <ul class="tags" aria-label="Tecnologías"><li>C#</li><li>WPF</li><li>WebView2</li></ul>
+      <a class="inline-link" href="https://github.com/jacu2006/SearchWin">Código de SearchWin</a></div>
+    </article>
+    <article class="card project" data-category="ia">
+      <a class="cover cover-fisc" href="https://chatbot-fisc-utp.onrender.com/" aria-label="Probar el Chatbot FISC UTP"><img src="img/chatbot-fisc-hola.jpg" width="1713" height="941" loading="lazy" decoding="async" alt="Conversación real: el usuario escribe Hola y el Chatbot FISC explica en qué consultas académicas puede ayudar"></a>
+      <div class="card-copy"><p class="eyebrow">IA aplicada</p><h3>Chatbot FISC UTP</h3>
+      <p>Asistente que consulta documentos de la facultad antes de responder preguntas académicas.</p>
+      <ul class="tags" aria-label="Tecnologías"><li>Python</li><li>RAG</li></ul>
+      <div class="actions project-links"><a class="inline-link" href="https://chatbot-fisc-utp.onrender.com/">Ver demo</a><a class="inline-link" href="https://github.com/jacu2006/chatbot-fisc-utp">Código del Chatbot FISC</a></div></div>
+    </article>
+    <article class="card project" data-category="web">
+      <a class="cover cover-canal" href="https://jacu2006.github.io/Canal-vivo-3D/" aria-label="Ver la demo de Canal Vivo 3D"><img src="img/canal-vivo-3d-portada.jpg" width="1440" height="664" loading="lazy" decoding="async" alt="Portada de Canal Vivo 3D con el perfil del Canal y sus esclusas"></a>
+      <div class="card-copy"><p class="eyebrow">Web 3D · Proyecto en equipo</p><h3>Canal Vivo 3D</h3>
+      <p>Proyecto universitario de Animación Digital que explica el funcionamiento de las esclusas del Canal de Panamá mediante una experiencia 3D.</p>
+      <ul class="tags" aria-label="Áreas"><li>Animación digital</li><li>Web 3D</li></ul>
+      <div class="actions project-links"><a class="inline-link" href="https://jacu2006.github.io/Canal-vivo-3D/">Ver demo</a><a class="inline-link" href="https://github.com/jacu2006/Canal-vivo-3D">Repositorio de Canal Vivo 3D</a></div></div>
+    </article>
+    <article class="card project" data-category="web">
+      <a class="cover cover-fragata" href="https://la-fragata-panama.jader9604.workers.dev/" aria-label="Ver la demo de La Fragata Panamá"><img src="img/la-fragata-portada.jpg" width="1440" height="780" loading="lazy" decoding="async" alt="Portada de La Fragata Panamá sobre una mesa servida"></a>
+      <div class="card-copy"><p class="eyebrow">Desarrollo web · Concepto independiente</p><h3>La Fragata Panamá</h3>
+      <p>Prototipo no oficial para un restaurante, con menú interactivo, galería y un flujo de reservas por WhatsApp.</p>
+      <ul class="tags" aria-label="Tecnologías"><li>React</li><li>TypeScript</li></ul>
+      <div class="actions project-links"><a class="inline-link" href="https://la-fragata-panama.jader9604.workers.dev/">Ver demo</a><a class="inline-link" href="https://github.com/jacu2006/la-fragata-panama">Código de La Fragata</a></div></div>
+    </article>
+  </div>
+
+  <details class="archive">
+    <summary>Ver proyectos anteriores</summary>
+    <div class="archive-grid">
+      <article><img src="img/veranidia_store.jpeg" width="320" height="190" alt="" loading="lazy"><div><h3>Veranidia Store</h3><p>Comercio electrónico</p><a href="https://veranidiastore.netlify.app/">Ver el sitio</a></div></article>
+      <article><img src="img/aura_%26_root.jpeg" width="320" height="190" alt="" loading="lazy"><div><h3>Aura &amp; Root</h3><p>Tienda de impresión bajo demanda</p><a href="https://auraandroot.myshopify.com/">Ver la tienda</a></div></article>
+      <article><img src="img/Canal_YT.jpeg" width="320" height="190" alt="" loading="lazy"><div><h3>Explota Tu Mente</h3><p>Canal de YouTube</p><a href="https://www.youtube.com/@explotatumente2006">Ver el canal</a></div></article>
     </div>
+  </details>
+</div>
+</section>
 
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="container nav-content">
-            <a href="#home" class="nav-logo">
-                <span class="material-symbols-outlined">grid_view</span>
-                MI PORTAFOLIO
-            </a>
-            <div class="nav-links">
-                <a href="#about" class="nav-link">Sobre mí</a>
-                <a href="#work" class="nav-link active">Proyectos</a>
-            </div>
-            <a href="#contact" class="nav-cta">Contacto</a>
-            <button class="mobile-toggle material-symbols-outlined" id="mobile-menu-btn" aria-label="Abrir menú">menu</button>
-        </div>
-    </nav>
+<section class="about shell" id="about" aria-labelledby="about-title">
+  <div><p class="eyebrow">Sobre mí</p><h2 id="about-title">De la idea al prototipo.</h2></div>
+  <div><p>Estudio en la Universidad Tecnológica de Panamá. Me gusta convertir ideas en herramientas que se puedan probar: desde una app para Android hasta una experiencia que explica el Canal en 3D.</p>
+  <ul class="tags" aria-label="Áreas de interés"><li>Desarrollo web</li><li>Automatización</li><li>Software de escritorio</li><li>Web 3D</li></ul></div>
+</section>
 
-    <main>
-        <!-- Hero Section -->
-        <section class="hero" id="home">
-            <div class="container hero-grid">
-                <div class="hero-content reveal">
-                    <span class="hero-label">Ingeniero en Sistemas Computacionales</span>
-                    <h1 class="hero-title">
-                        Javier Alberto <br><span>Acuña Castro</span>
-                    </h1>
-                    <p class="hero-desc">
-                        Soy un apasionado de la Inteligencia Artificial y la programación. 
-                        Con mis proyectos busco demostrar mi capacidad resolviendo problemas reales
-                        e innovando con el apoyo de la Inteligencia Artificial mediante Vibe Coding.
-                    </p>
-                    <div class="hero-actions">
-                        <a href="#work" class="btn-primary">Ver Proyectos Destacados</a>
-                        <a href="#about" class="btn-glass">Conóceme Más</a>
-                    </div>
-                </div>
-                
-                <div class="hero-visual reveal">
-                    <div class="hero-image-wrap">
-                        <img src="profile_pic.jpg" alt="Javier Alberto Acuña Castro" class="hero-image">
-                    </div>
-                    <div class="glass-card hero-floating-card">
-                        <span class="material-symbols-outlined">terminal</span>
-                        <p>Systems Architect & AI Researcher</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- About Section -->
-        <section class="section about" id="about">
-            <div class="container about-grid">
-                <div class="about-text reveal">
-                    <h2 class="about-title">Ingeniería con una 
-Lente Editorial</h2>
-                    <p>
-                        Actualmente estudiando la carrera de Ingeniería en Sistemas Computacionales 
-                        en la Universidad Tecnológica de Panamá, apasionado de la Inteligencia Artificial 
-                        y la programación.
-                    </p>
-                    <p>
-                        Me gusta crear cosas que solucionen problemas reales poniendo a disposición 
-                        todos mis conocimientos y habilidades para el bien de las personas.
-                    </p>
-                </div>
-                <div class="skills-grid reveal">
-                    <div class="skill-card">
-                        <span class="material-symbols-outlined skill-icon">neurology</span>
-                        <h3>Inteligencia Artificial</h3>
-                        <p>Desarrollo de sistemas inteligentes que se adaptan y solucionan problemas.</p>
-                    </div>
-                    <div class="skill-card">
-                        <span class="material-symbols-outlined skill-icon">auto_awesome_motion</span>
-                        <h3>Sistemas de Diseño</h3>
-                        <p>Arquitecturas de UI escalables con un enfoque en minimalismo y usabilidad.</p>
-                    </div>
-                    <div class="skill-card">
-                        <span class="material-symbols-outlined skill-icon">developer_board</span>
-                        <h3>Ingeniería de Software</h3>
-                        <p>Bases backend robustas y lógicas funcionales para aplicaciones complejas.</p>
-                    </div>
-                    <div class="skill-card">
-                        <span class="material-symbols-outlined skill-icon">filter_vintage</span>
-                        <h3>Minimalismo</h3>
-                        <p>Eliminar el ruido abstracto para encontrar claridad funcional en cada interfaz.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects (Bento Grid) -->
-        <section class="section projects" id="work">
-            <div class="container">
-                <div class="section-header reveal">
-                    <div>
-                        <span class="section-label">Portafolio</span>
-                        <h2 class="section-title">Proyectos Destacados</h2>
-                    </div>
-                    <p class="section-desc">Aquí presento algunas de las soluciones desarrolladas con tecnologías modernas.</p>
-                </div>
-
-                <div class="bento-grid">
-                    <!-- Proyecto 1 -->
-                    <div class="bento-item reveal">
-                        <div class="bento-img-wrap">
-                            <img src="veranidia_store.jpeg" alt="Veranidia Store" class="bento-img">
-                            <div class="bento-overlay">
-                                <a href="https://veranidiastore.netlify.app/" target="_blank" class="bento-btn">Ver Proyecto</a>
-                            </div>
-                        </div>
-                        <div class="bento-info">
-                            <div>
-                                <h3 class="bento-name">Veranidia Store</h3>
-                                <p class="bento-cat">E-commerce Architecture</p>
-                            </div>
-                            <span class="bento-year" title="Fecha de creación">2026</span>
-                        </div>
-                    </div>
-
-                    <!-- Proyecto 2 -->
-                    <div class="bento-item reveal">
-                        <div class="bento-img-wrap">
-                            <img src="zenpulse.jpg" alt="ZenPulse App" class="bento-img">
-                            <div class="bento-overlay">
-                                <a href="https://zenpulseapp.netlify.app/" target="_blank" class="bento-btn">Ver Proyecto</a>
-                            </div>
-                        </div>
-                        <div class="bento-info">
-                            <div>
-                                <h3 class="bento-name">ZenPulse</h3>
-                                <p class="bento-cat">App de Bienestar e IA</p>
-                            </div>
-                            <span class="bento-year" title="Fecha de creación">2026</span>
-                        </div>
-                    </div>
-
-                    <!-- Proyecto 3 -->
-                    <div class="bento-item reveal">
-                        <div class="bento-img-wrap">
-                            <img src="aura_&_root.jpeg" alt="Aura & Root" class="bento-img">
-                            <div class="bento-overlay">
-                                <a href="https://auraandroot.myshopify.com/" target="_blank" class="bento-btn">Ver Tienda</a>
-                            </div>
-                        </div>
-                        <div class="bento-info">
-                            <div>
-                                <h3 class="bento-name">Aura & Root</h3>
-                                <p class="bento-cat">Print-on-Demand Store</p>
-                            </div>
-                            <span class="bento-year" title="Fecha de creación">2026</span>
-                        </div>
-                    </div>
-
-                    <!-- Proyecto 4 -->
-                    <div class="bento-item reveal">
-                        <div class="bento-img-wrap">
-                            <img src="Canal_YT.jpeg" alt="Explota Tu Mente YouTube" class="bento-img">
-                            <div class="bento-overlay">
-                                <a href="https://www.youtube.com/@explotatumente2006" target="_blank" class="bento-btn">Ver Canal</a>
-                            </div>
-                        </div>
-                        <div class="bento-info">
-                            <div>
-                                <h3 class="bento-name">Explota Tu Mente</h3>
-                                <h4 class="bento-cat">Canal de YouTube automatizado por IA</h4>
-                            </div>
-                            <span class="bento-year" title="Fecha de creación">2026</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section class="section" id="contact">
-            <div class="container reveal">
-                <div class="contact-wrap">
-                    <div class="contact-glow"></div>
-                    <div class="contact-grid">
-                        <div class="contact-info">
-                            <h2 class="contact-title">Iniciemos el <br> próximo proyecto.</h2>
-                            <p class="contact-desc">Buscando nuevas oportunidades laborales y la creación de estándares digitales.</p>
-                            
-                            <span class="section-label" style="color: #b0c9e8; margin-bottom: 24px;">Mis formas de contacto</span>
-                            <a href="mailto:jader9604@gmail.com" class="contact-email">
-                                <span class="material-symbols-outlined" style="font-size: 1.5rem; vertical-align: middle; margin-right: 8px;">mail</span>
-                                jader9604@gmail.com
-                                <span class="material-symbols-outlined">arrow_forward</span>
-                            </a>
-                            <br><br>
-                            <a href="https://wa.me/50762616190" target="_blank" class="contact-email" style="font-size:1.1rem; opacity:0.9; display: flex; align-items: center; gap: 8px;">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="color: #25D366;">
-                                    <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.438 9.889-9.886.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.98zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
-                                </svg>
-                                +507 6261-6190
-                            </a>
-
-                            <div class="social-links-wrap" style="margin-top: 48px;">
-                                <span class="section-label" style="color: #b0c9e8; margin-bottom: 24px;">Mis redes</span>
-                                <div class="social-links" style="margin-top: 0;">
-                                    <a href="https://www.linkedin.com/in/javier-acuña-b048a0380" target="_blank" class="social-link" style="display: flex; align-items: center; gap: 6px;">
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
-                                        LinkedIn
-                                    </a>
-                                    <a href="https://github.com/jacu2006" target="_blank" class="social-link" style="display: flex; align-items: center; gap: 6px;">
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                                        GitHub
-                                    </a>
-                                    <a href="https://www.instagram.com/jacu3012/" target="_blank" class="social-link" style="display: flex; align-items: center; gap: 6px;">
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-                                        Instagram
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="contact-form-wrapper">
-                            <form class="contact-form">
-                                <div class="form-group">
-                                    <label>Nombre Completo</label>
-                                    <input type="text" class="form-input" placeholder="Tu nombre" required>
-                                </div>
-                                <div class="form-group">
-                                    <label>Correo Electrónico</label>
-                                    <input type="email" class="form-input" placeholder="correo@ejemplo.com" required>
-                                </div>
-                                <div class="form-group">
-                                    <label>Mensaje</label>
-                                    <textarea class="form-input" placeholder="Háblame sobre tus ideas..." required></textarea>
-                                </div>
-                                <button type="submit" class="btn-submit">Enviar Mensaje</button>
-                            </form>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container footer-content">
-            <a href="#home" class="footer-logo">MI PORTAFOLIO</a>
-            <div class="footer-links">
-                <a href="#about">Sobre Mí</a>
-                <a href="#work">Proyectos</a>
-            </div>
-            <p class="footer-copy">© 2026 Javier Acuña. Todos los derechos reservados.</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+<section class="contact shell" id="contact" aria-labelledby="contact-title">
+  <div><p class="eyebrow">Contacto</p><h2 id="contact-title">¿Hablamos?</h2><p>Si quieres conversar sobre un proyecto o una oportunidad, escríbeme directamente.</p></div>
+  <div class="contact-actions">
+    <a class="button primary" href="mailto:jader9604@gmail.com">Escríbeme por correo</a>
+    <a class="button outline" href="https://www.linkedin.com/in/javier-acu%C3%B1a-b048a0380">LinkedIn</a>
+    <a class="button outline" href="https://wa.me/50762616190">WhatsApp</a>
+  </div>
+</section>
+</main>
+<footer class="shell footer"><p>Javier Acuña · Panamá</p><a href="https://github.com/jacu2006">GitHub</a><a href="#home">Volver al inicio</a></footer>
 </body>
 </html>
